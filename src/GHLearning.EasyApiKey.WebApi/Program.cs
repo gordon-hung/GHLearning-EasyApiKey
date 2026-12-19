@@ -10,7 +10,7 @@ using Microsoft.AspNetCore.HttpLogging;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.Net.Http.Headers;
-using Microsoft.OpenApi.Models;
+using Microsoft.OpenApi;
 using OpenTelemetry;
 using OpenTelemetry.Exporter;
 using OpenTelemetry.Metrics;
@@ -44,21 +44,10 @@ builder.Services.AddSwaggerGen(options =>
 
 	options.AddSecurityDefinition("ApiKey", securityScheme);
 
-	var securityRequirement = new OpenApiSecurityRequirement
+	options.AddSecurityRequirement(document => new OpenApiSecurityRequirement
 	{
-		{
-			new OpenApiSecurityScheme
-			{
-				Reference = new OpenApiReference
-				{
-					Type = ReferenceType.SecurityScheme,
-					Id = "ApiKey"
-				}
-			},
-			[]
-		}
-	};
-	options.AddSecurityRequirement(securityRequirement);
+		[new OpenApiSecuritySchemeReference("ApiKey", document)] = []
+	});
 
 	options.EnableAnnotations();
 

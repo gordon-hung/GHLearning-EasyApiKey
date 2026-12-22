@@ -37,6 +37,8 @@ dotnet build
 dotnet test
 ```
 
+Tests must stay isolated: never connect to a real remote API, OpenTelemetry collector or any other external service. Replace clients with substitutes or in-memory implementations. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
+
 CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/dotnet.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions

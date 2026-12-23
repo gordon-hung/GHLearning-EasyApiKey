@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easyapikey**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-apikey-sample**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easyapikey`
-- Solution: `GHLearning.EasyApiKey.sln`
+- GitHub: `gordon-hung/ghlearning-apikey-sample`
+- Solution: `GHLearning.ApiKeySample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasyApiKey.Application/GHLearning.EasyApiKey.Application.csproj` (library/app)
-  - `src/GHLearning.EasyApiKey.Core/GHLearning.EasyApiKey.Core.csproj` (library/app)
-  - `src/GHLearning.EasyApiKey.Infrastructure/GHLearning.EasyApiKey.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.EasyApiKey.SharedKernel/GHLearning.EasyApiKey.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.EasyApiKey.WebApi/GHLearning.EasyApiKey.WebApi.csproj` (web)
-  - `tests/GHLearning.EasyApiKey.ApplicationTests/GHLearning.EasyApiKey.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.EasyApiKey.InfrastructureTests/GHLearning.EasyApiKey.InfrastructureTests.csproj` (tests)
-  - `tests/GHLearning.EasyApiKey.WebApiTests/GHLearning.EasyApiKey.WebApiTests.csproj` (tests)
+  - `src/GHLearning.ApiKeySample.Application/GHLearning.ApiKeySample.Application.csproj` (library/app)
+  - `src/GHLearning.ApiKeySample.Core/GHLearning.ApiKeySample.Core.csproj` (library/app)
+  - `src/GHLearning.ApiKeySample.Infrastructure/GHLearning.ApiKeySample.Infrastructure.csproj` (library/app)
+  - `src/GHLearning.ApiKeySample.SharedKernel/GHLearning.ApiKeySample.SharedKernel.csproj` (library/app)
+  - `src/GHLearning.ApiKeySample.WebApi/GHLearning.ApiKeySample.WebApi.csproj` (web)
+  - `tests/GHLearning.ApiKeySample.ApplicationTests/GHLearning.ApiKeySample.ApplicationTests.csproj` (tests)
+  - `tests/GHLearning.ApiKeySample.InfrastructureTests/GHLearning.ApiKeySample.InfrastructureTests.csproj` (tests)
+  - `tests/GHLearning.ApiKeySample.WebApiTests/GHLearning.ApiKeySample.WebApiTests.csproj` (tests)
 
 ## Build and test
 
